@@ -1,0 +1,16 @@
+# Airflow
+airflow/logs/
+airflow/plugins/
+airflow/config/
+airflow/.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Database (opsional)
+*.db
+
+# OS
+.DS_Store
+Thumbs.db
